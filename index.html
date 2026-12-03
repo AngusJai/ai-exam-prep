@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Exam Prep Hub | 人工智能溫習全攻略 (Ch1–Ch6)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="lang-both">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">☰</button>
+      <div class="brand">
+        <span>🧠 AI Exam Prep</span>
+        <span class="brand-pill">Ch1–Ch6 中英雙語</span>
+      </div>
+    </div>
+    <div class="topbar-controls">
+      <div class="seg-control" role="group" aria-label="Language Mode">
+        <button class="seg-btn active" data-lang="both">中英 Both</button>
+        <button class="seg-btn" data-lang="zh">中文 ZH</button>
+        <button class="seg-btn" data-lang="en">EN</button>
+      </div>
+      <button class="icon-btn" id="themeBtn" title="Toggle Dark/Light Mode">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="nav-group-label">🎯 Exam Command Center 考試總覽</div>
+      <button class="nav-item active" data-view="home">
+        <span>🏠 總覽 &amp; 溫習進度 Overview</span>
+      </button>
+      <button class="nav-item" data-view="essays">
+        <span>✍️ 大題滿分攻略 Essays</span>
+        <span class="nav-badge hot">Ch6 40%</span>
+      </button>
+      <button class="nav-item" data-view="mcq">
+        <span>✅ MCQ 題庫測驗 Quiz</span>
+        <span class="nav-badge">36 題</span>
+      </button>
+      <button class="nav-item" data-view="labs">
+        <span>🧪 互動模擬器 Interactive Labs</span>
+        <span class="nav-badge hot">A* / CSP / Logic</span>
+      </button>
+
+      <div class="nav-group-label">📚 Chapters 1–6 PPT 零基礎精讀</div>
+      <div id="chapterNavList"></div>
+    </aside>
+
+    <main class="content" id="mainContent"></main>
+  </div>
+
+  <script src="chapters-data.js"></script>
+  <script src="exam-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
