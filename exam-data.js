@@ -713,5 +713,347 @@ window.MCQ_QUESTIONS = [
     ],
     answer: 1,
     explain: { en: "Nested quantifiers of different types (∀ and ∃) are NOT commutative — swapping their order completely changes the meaning!", zh: "不同量詞（∀ 同 ∃）嵌套時絕對唔可以對調次序，對調後意思完全唔同！" }
+  },
+
+  // ================= REAL MIDTERM PAST PAPER (Q1–Q14, 5-Option Style!) =================
+  {
+    id: 101, chapter: "past",
+    q: { en: "[Midterm Q1] Which of the following is NOT a way to implement AI?", zh: "[上次 Midterm 真題 Q1] 以下哪一項「不是」實現 AI 的方式？" },
+    options: [
+      { en: "Model-based", zh: "基於模型（Model-based）" },
+      { en: "Data-based", zh: "基於數據（Data-based）" },
+      { en: "Intuition-based", zh: "基於直覺（Intuition-based）" },
+      { en: "All Above", zh: "以上皆是" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 2,
+    explain: { en: "Ch1 Slide 5 lists two ways to implement AI: Model-based and Data-based (Statistics). Intuition-based is NOT one of them.", zh: "Ch1 第 5 頁明確列出實現 AI 嘅兩種方法：Model-based 同 Data-based，無 Intuition-based。" }
+  },
+  {
+    id: 102, chapter: "past",
+    q: { en: "[Midterm Q2] What is the main limitation of AI compared to humans?", zh: "[上次 Midterm 真題 Q2] 與人類相比，AI 的主要局限是甚麼？" },
+    options: [
+      { en: "Speed", zh: "速度" },
+      { en: "Creativity", zh: "創造力（Creativity）" },
+      { en: "Automation", zh: "自動化" },
+      { en: "All Above", zh: "以上皆是" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 1,
+    explain: { en: "Ch1 Slide 6 & 42: AI excels at speed & automation (labor-intensive tasks), while humans excel at intelligence-intensive work & creativity/ideas.", zh: "Ch1 第 6 同 42 頁：AI 擅長速度同自動化（勞力重複工作），但創造力（Creativity）同高智能工作仍然係人類強項。" }
+  },
+  {
+    id: 103, chapter: "past",
+    q: { en: "[Midterm Q3] Which AI achievement is associated with Google DeepMind?", zh: "[上次 Midterm 真題 Q3] 哪一項 AI 成就與 Google DeepMind 相關？" },
+    options: [
+      { en: "Chess champion", zh: "國際象棋冠軍" },
+      { en: "Go champion", zh: "圍棋冠軍（Go champion）" },
+      { en: "Poker champion", zh: "撲克冠軍" },
+      { en: "All Above", zh: "以上皆是" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 1,
+    explain: { en: "Ch1 Slide 8: Google DeepMind (AlphaGo) — for playing Go, even better than the human champion.", zh: "Ch1 第 8 頁直接寫明：Google DeepMind for playing Go（圍棋），超越人類冠軍。" }
+  },
+  {
+    id: 104, chapter: "past",
+    q: { en: "[Midterm Q4] The Turing Test evaluates:", zh: "[上次 Midterm 真題 Q4] 圖靈測試（Turing Test）評估的是：" },
+    options: [
+      { en: "Rationality", zh: "理性" },
+      { en: "Efficiency", zh: "效率" },
+      { en: "Human-like behavior", zh: "類人行為（Human-like behavior）" },
+      { en: "All Above", zh: "以上皆是" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 2,
+    explain: { en: "Ch1 Slide 26: The Turing Test is the standard to judge if a system can act/behave humanly.", zh: "Ch1 第 26 頁：圖靈測試用來判斷電腦能否展現「像人類一樣的行為（act humanly）」。" }
+  },
+  {
+    id: 105, chapter: "past",
+    q: { en: "[Midterm Q5] Which cognitive task involves converting English ↔ Data Structure?", zh: "[上次 Midterm 真題 Q5] 哪一項認知任務涉及「英文 ↔ 資料結構」的轉換？" },
+    options: [
+      { en: "Natural language processing", zh: "自然語言處理（NLP）" },
+      { en: "Knowledge representation", zh: "知識表示" },
+      { en: "Automated reasoning", zh: "自動推理" },
+      { en: "All Above", zh: "以上皆是" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 0,
+    explain: { en: "Ch1 Slide 27 exact quote: 'Natural language processing • English ↔ Data Structure'. (Knowledge representation is 'Data ↔ knowledge'.)", zh: "Ch1 第 27 頁原文：Natural language processing = English ↔ Data Structure（記住：Knowledge representation 係 Data ↔ knowledge！）。" }
+  },
+  {
+    id: 106, chapter: "past",
+    q: { en: "[Midterm Q6] The Total Turing Test adds:", zh: "[上次 Midterm 真題 Q6] 完全圖靈測試（Total Turing Test）額外增加了：" },
+    options: [
+      { en: "Robotics & Computer vision", zh: "機械人技術與電腦視覺" },
+      { en: "Knowledge & Reasoning", zh: "知識與推理" },
+      { en: "Translation & Creativity", zh: "翻譯與創造力" },
+      { en: "All Above", zh: "以上皆是" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 0,
+    explain: { en: "Ch1 Slide 28: Total Turing Test includes two more issues — Computer vision (seeing) and Robotics (acting).", zh: "Ch1 第 28 頁：完全圖靈測試額外加上 Computer vision（視覺）同 Robotics（機械人行動）。" }
+  },
+  {
+    id: 107, chapter: "past",
+    q: { en: "[Midterm Q7] Rational systems focus on:", zh: "[上次 Midterm 真題 Q7] 理性系統（Rational systems）著重於：" },
+    options: [
+      { en: "Human-like behavior", zh: "類人行為" },
+      { en: "Correct results", zh: "正確結果（Correct results）" },
+      { en: "Emotions", zh: "情感" },
+      { en: "All Above", zh: "以上皆是" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 1,
+    explain: { en: "Ch1 Slide 25 & 30: Rational systems don't care about mimicking human methods—they only care about correctness of the outcome (Correct results).", zh: "Ch1 第 25 & 30 頁：理性系統唔理係咪似人，只重視結果正確（Correct results）。" }
+  },
+  {
+    id: 108, chapter: "past",
+    q: { en: "[Midterm Q8] Which job type is most likely replaced by AI?", zh: "[上次 Midterm 真題 Q8] 哪種工作類型最有可能被 AI 取代？（注意 All Above 陷阱！）" },
+    options: [
+      { en: "Programmer", zh: "程式員（Programmer）" },
+      { en: "Taxi driver", zh: "的士司機（Taxi driver）" },
+      { en: "Catering assistants", zh: "餐飲助理（Catering assistants）" },
+      { en: "All Above", zh: "以上皆是（All Above）" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 3,
+    explain: { en: "Ch1 Slide 9 shows Autonomous Driver, and Slide 38 explicitly lists Catering assistants (69%) AND Programmer inside the 'Labor intensive' high-risk box → All Above!", zh: "Ch1 第 9 頁講自動駕駛，第 38 頁圖表同時列出 Catering assistants (69%) 同 Labor intensive 框入面嘅 Programmer，全部都屬於高風險被取代 → 選 All Above！" }
+  },
+  {
+    id: 109, chapter: "past",
+    q: { en: "[Midterm Q9] AI programs differ from traditional algorithms because they:", zh: "[上次 Midterm 真題 Q9] AI 程式與傳統演算法的分別在於它們：" },
+    options: [
+      { en: "Are designed by humans", zh: "由人類設計" },
+      { en: "Ignore logic", zh: "忽略邏輯" },
+      { en: "Learn from data", zh: "從數據中學習（Learn from data）" },
+      { en: "All Above", zh: "以上皆是" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 2,
+    explain: { en: "Ch1 Slide 40: Traditional algorithms are designed by humans; AI programs learn / are created from data directly.", zh: "Ch1 第 40 頁：傳統演算法由人類設計，AI 程式則直接從數據學習（Learn from data）。" }
+  },
+  {
+    id: 110, chapter: "past",
+    q: { en: "[Midterm Q10] AI prompt engineering mainly involves:", zh: "[上次 Midterm 真題 Q10] AI 提示工程（Prompt Engineering）主要涉及：" },
+    options: [
+      { en: "Writing code", zh: "編寫程式碼" },
+      { en: "Giving natural language instructions", zh: "給予自然語言指令" },
+      { en: "Debugging", zh: "除錯" },
+      { en: "All Above", zh: "以上皆是" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 1,
+    explain: { en: "Ch1 Slide 21: 'No more programming but use our natural language (English / Chinese). Tell the LLM what to generate with constraints.'", zh: "Ch1 第 21 頁：唔再直接寫 code，而係用自然語言（中/英文）向 LLM 下指令同限制條件。" }
+  },
+  {
+    id: 111, chapter: "past",
+    q: { en: "[Midterm Q11] An agent perceives its environment through:", zh: "[上次 Midterm 真題 Q11] 代理透過甚麼感知環境？" },
+    options: [
+      { en: "Sensors", zh: "感應器（Sensors）" },
+      { en: "Actuators", zh: "執行器（Actuators）" },
+      { en: "Programs", zh: "程式" },
+      { en: "All Above", zh: "以上皆是" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 0,
+    explain: { en: "Ch2 Slide 1: An agent perceives its environment through Sensors (Input) and acts upon it through Actuators (Output).", zh: "Ch2 第 1 頁：透過 Sensors（感應器）感知環境，透過 Actuators（執行器）採取行動。" }
+  },
+  {
+    id: 112, chapter: "past",
+    q: { en: "[Midterm Q12] In the vacuum-cleaner world, which is NOT an action?", zh: "[上次 Midterm 真題 Q12] 在吸塵機世界中，哪一項「不是」行動？（★ 經典 None Above 陷阱！）" },
+    options: [
+      { en: "Move left", zh: "向左移" },
+      { en: "Move right", zh: "向右移" },
+      { en: "Suck", zh: "吸塵" },
+      { en: "All Above", zh: "以上皆是" },
+      { en: "None Above", zh: "以上皆非（None Above）" }
+    ],
+    answer: 4,
+    explain: { en: "TRAP! Ch2 Slide 3 lists Actions: Move left, Move right, Suck, Do nothing. All three (a, b, c) ARE valid actions, so the answer to 'which is NOT' is e) None Above!", zh: "老師經典陷阱！Move left、Move right、Suck 全部都係合法行動，所以問「邊個唔係」答案係 <strong>e) None Above</strong>！" }
+  },
+  {
+    id: 113, chapter: "past",
+    q: { en: "[Midterm Q13] Rationality of an agent is measured by:", zh: "[上次 Midterm 真題 Q13] 代理的理性是由甚麼來衡量的？" },
+    options: [
+      { en: "Path cost", zh: "路徑成本" },
+      { en: "Performance measure", zh: "效能評估（Performance measure）" },
+      { en: "Depth", zh: "深度" },
+      { en: "All Above", zh: "以上皆是" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 1,
+    explain: { en: "Ch2 Slide 6–7: We need a Performance measure P (Score = P(Result)) to judge whether the agent's outputs are rational.", zh: "Ch2 第 6–7 頁：代理係咪理性，係透過 Performance measure（效能評估 P）去評分判斷。" }
+  },
+  {
+    id: 114, chapter: "past",
+    q: { en: "[Midterm Q14] Which is NOT part of rationality items?", zh: "[上次 Midterm 真題 Q14] 以下哪一項「不是」決定理性的項目？（★ 經典 None Above 陷阱！）" },
+    options: [
+      { en: "Performance measure", zh: "效能評估" },
+      { en: "Prior knowledge", zh: "先驗知識" },
+      { en: "Percept sequence", zh: "感知序列" },
+      { en: "All Above", zh: "以上皆是" },
+      { en: "None Above", zh: "以上皆非（None Above）" }
+    ],
+    answer: 4,
+    explain: { en: "TRAP! Ch2 Slide 9 lists 4 rationality items: Performance measure, Prior knowledge, Available actions, and Percept sequence. All three (a, b, c) ARE rationality items → e) None Above!", zh: "又係老師招牌陷阱！a、b、c 全部都係決定理性嘅 4 大要素之一，所以問「邊個唔係」答案係 <strong>e) None Above</strong>！" }
+  },
+
+  // ================= PROFESSOR-STYLE 5-OPTION PREDICTIONS FOR CH4–CH6 (12 MCQs) =================
+  {
+    id: 201, chapter: "predict",
+    q: { en: "[Ch4 5-Opt Prediction] Which of the following is a drawback of Hill-Climbing search?", zh: "[Ch4 老師同款預測] 以下哪一項是爬山演算法（Hill-Climbing）的缺點？" },
+    options: [
+      { en: "Local maxima", zh: "局部最大值" },
+      { en: "Ridges", zh: "山脊" },
+      { en: "Plateaux / Shoulders", zh: "高原 / 平台" },
+      { en: "All Above", zh: "以上皆是（All Above）" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 3,
+    explain: { en: "Ch4 Slides 33–35 list all three (Local maxima, Ridges, Plateaux/Shoulders) as drawbacks of Hill-Climbing → d) All Above!", zh: "Ch4 第 33–35 頁列出爬山法三大缺點正正就係 Local maxima、Ridges 同 Plateaux → 選 d) All Above！" }
+  },
+  {
+    id: 202, chapter: "predict",
+    q: { en: "[Ch4 5-Opt Prediction] Which of the following is NOT true about A* search with an admissible heuristic?", zh: "[Ch4 老師同款預測] 關於使用可採納啟發函數的 A* 搜尋，以下哪項「不正確」？" },
+    options: [
+      { en: "It uses f(n) = g(n) + h(n)", zh: "它使用 f(n) = g(n) + h(n)" },
+      { en: "It is complete and optimal", zh: "它是完備且最優的" },
+      { en: "h(n) never overestimates the cost to the goal", zh: "h(n) 永遠不會高估到目標的成本" },
+      { en: "All Above", zh: "以上皆是" },
+      { en: "None Above", zh: "以上皆非（None Above）" }
+    ],
+    answer: 4,
+    explain: { en: "All three statements (a, b, c) ARE true about A* with an admissible heuristic! So 'which is NOT true' → e) None Above!", zh: "陷阱題！a、b、c 全部都係啱嘅，所以問「邊句唔啱」→ 選 <strong>e) None Above</strong>！" }
+  },
+  {
+    id: 203, chapter: "predict",
+    q: { en: "[Ch4 5-Opt Prediction] In the 8-puzzle, h2 (Manhattan distance) is better than h1 (misplaced tiles) because:", zh: "[Ch4 老師同款預測] 在八數碼中，h2（曼哈頓距離）比 h1（錯位數）更好，因為：" },
+    options: [
+      { en: "h2 dominates h1 (h2(n) ≥ h1(n) without overestimating)", zh: "h2 支配 h1（h2 ≥ h1 且不高估）" },
+      { en: "h2 gives a smaller effective branching factor b*", zh: "h2 帶來更小的有效分支因子 b*" },
+      { en: "h2 expands fewer nodes in A*", zh: "h2 在 A* 中展開更少節點" },
+      { en: "All Above", zh: "以上皆是（All Above）" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 3,
+    explain: { en: "Ch4 Slides 18–20: h2 dominates h1, has smaller b*(h2) < b*(h1), and expands far fewer nodes → d) All Above!", zh: "Ch4 第 18–20 頁：a、b、c 全部正確 → 選 d) All Above！" }
+  },
+  {
+    id: 204, chapter: "predict",
+    q: { en: "[Ch4 5-Opt Prediction] Which operator is used in Genetic Algorithms (GA) to reproduce offspring?", zh: "[Ch4 老師同款預測] 遺傳演算法（GA）使用哪種操作來產生後代？" },
+    options: [
+      { en: "Crossover", zh: "交叉（Crossover）" },
+      { en: "Mutation", zh: "突變（Mutation）" },
+      { en: "Selection based on fitness", zh: "按適應度選擇（Selection）" },
+      { en: "All Above", zh: "以上皆是（All Above）" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 3,
+    explain: { en: "Ch4 Slides 43–45: GA uses Selection (by fitness), Crossover (combining two parents), and Mutation → d) All Above!", zh: "Ch4 第 43–45 頁：GA 包含 Selection、Crossover 同 Mutation → 選 d) All Above！" }
+  },
+  {
+    id: 205, chapter: "predict",
+    q: { en: "[Ch5 5-Opt Prediction] Which of the following is NOT a general-purpose heuristic used to speed up CSP backtracking?", zh: "[Ch5 老師同款預測] 以下哪一項「不是」用來加速 CSP 回溯搜尋的通用啟發式？" },
+    options: [
+      { en: "Minimum Remaining Values (MRV)", zh: "最小剩餘值（MRV）" },
+      { en: "Degree Heuristic (DH)", zh: "度數啟發式（DH）" },
+      { en: "Least-Constraining Value (LCV)", zh: "最少約束值（LCV）" },
+      { en: "All Above", zh: "以上皆是" },
+      { en: "None Above", zh: "以上皆非（None Above）" }
+    ],
+    answer: 4,
+    explain: { en: "TRAP! MRV, Degree Heuristic, and LCV are ALL general-purpose CSP heuristics → e) None Above!", zh: "陷阱題！MRV、DH 同 LCV 全部都係 Ch5 教嘅 CSP 通用啟發式 → 選 <strong>e) None Above</strong>！" }
+  },
+  {
+    id: 206, chapter: "predict",
+    q: { en: "[Ch5 5-Opt Prediction] How can a unary constraint (e.g., SA ≠ green) be handled in a CSP?", zh: "[Ch5 老師同款預測] 在 CSP 中，一元約束（例如 SA ≠ green）如何處理？" },
+    options: [
+      { en: "Preprocessed by deleting the constrained value from the variable's domain", zh: "預處理：直接從變數值域中刪除受限的值" },
+      { en: "Converted into a hypergraph", zh: "轉換成超圖" },
+      { en: "Ignored during search", zh: "搜尋時忽略" },
+      { en: "All Above", zh: "以上皆是" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 0,
+    explain: { en: "Ch5 Slide 12: Every unary constraint can be preprocessed by deleting the forbidden value from the variable's domain, reducing O(d^n).", zh: "Ch5 第 12 頁：所有一元約束都可以預處理（直接喺值域刪走），順便縮小 O(d^n)。" }
+  },
+  {
+    id: 207, chapter: "predict",
+    q: { en: "[Ch5 5-Opt Prediction] Which property is TRUE about the Min-Conflicts heuristic for CSPs?", zh: "[Ch5 老師同款預測] 關於 CSP 的最小衝突法（Min-Conflicts），哪項描述正確？" },
+    options: [
+      { en: "Uses complete-state formulation", zh: "使用完整狀態定義" },
+      { en: "Runtime is independent of problem size (~50 steps for million-queens)", zh: "運行時間與問題規模無關（百萬皇后平均約 50 步）" },
+      { en: "Works well in dynamic environments", zh: "在動態環境中表現良好" },
+      { en: "All Above", zh: "以上皆是（All Above）" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 3,
+    explain: { en: "Ch5 Slides 32–34 explicitly state all three properties of Min-Conflicts → d) All Above!", zh: "Ch5 第 32–34 頁全部三點都有明確講到 → 選 d) All Above！" }
+  },
+  {
+    id: 208, chapter: "predict",
+    q: { en: "[Ch5 5-Opt Prediction] In a Tree Decomposition of a CSP, which condition must be satisfied?", zh: "[Ch5 老師同款預測] 在 CSP 的樹分解（Tree Decomposition）中，必須滿足哪個條件？" },
+    options: [
+      { en: "Every variable appears in at least one sub-problem", zh: "每個變數至少出現在一個子問題中" },
+      { en: "Every constrained pair of variables appears together in at least one sub-problem", zh: "每對有約束的變數必須一同出現在至少一個子問題中" },
+      { en: "If a variable appears in two sub-problems, it must appear in every sub-problem along the path connecting them", zh: "若同一變數出現在兩個子問題，必須出現在連接它們路徑上的每個子問題中" },
+      { en: "All Above", zh: "以上皆是（All Above）" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 3,
+    explain: { en: "Ch5 Slide 41 lists these exact 3 conditions for a valid Tree Decomposition → d) All Above!", zh: "Ch5 第 41 頁原文列出呢 3 個樹分解必備條件 → 選 d) All Above！" }
+  },
+  {
+    id: 209, chapter: "predict",
+    q: { en: "[Ch6 5-Opt Prediction] In the Wumpus World, which of the following is NOT one of the 5 percept elements [St, Bz, Gtr, Bp, Scr]?", zh: "[Ch6 老師同款預測] 在怪獸世界中，以下哪一項「不是」5 個感知元素之一？" },
+    options: [
+      { en: "Stench", zh: "臭味（Stench）" },
+      { en: "Breeze", zh: "微風（Breeze）" },
+      { en: "Glitter", zh: "閃光（Glitter）" },
+      { en: "All Above", zh: "以上皆是" },
+      { en: "None Above", zh: "以上皆非（None Above）" }
+    ],
+    answer: 4,
+    explain: { en: "TRAP! The 5 percepts are Stench, Breeze, Glitter, Bump, Scream. All three (a, b, c) ARE percepts → e) None Above!", zh: "陷阱題！5 個感知係 Stench、Breeze、Glitter、Bump、Scream，a/b/c 全部都係 → 選 <strong>e) None Above</strong>！" }
+  },
+  {
+    id: 210, chapter: "predict",
+    q: { en: "[Ch6 5-Opt Prediction] Which of the following is a mechanism that First-Order Logic (FOL) STILL lacks?", zh: "[Ch6 老師同款預測] 以下哪一項是一階邏輯（FOL）仍然缺乏的機制？（Ch6 PPT 細節題！）" },
+    options: [
+      { en: "Categories / Classification", zh: "分類（Categories / Classification）" },
+      { en: "Time (Temporal Logic)", zh: "時間（時序邏輯）" },
+      { en: "Events", zh: "事件（Events）" },
+      { en: "All Above", zh: "以上皆是（All Above）" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 3,
+    explain: { en: "Ch6 'Why FOL?' slide explicitly lists 3 drawbacks of FOL: Categories/Classification, Time (Temporal Logic), and Events → d) All Above!", zh: "Ch6「Why FOL?」果頁明確寫咗 FOL 仲未內置 Categories、Time 同 Events 三樣嘢 → 選 d) All Above！" }
+  },
+  {
+    id: 211, chapter: "predict",
+    q: { en: "[Ch6 5-Opt Prediction] In First-Order Logic, which symbols are considered 'Terms'?", zh: "[Ch6 老師同款預測] 在一階邏輯（FOL）中，哪些符號屬於「項（Terms）」？" },
+    options: [
+      { en: "Constant symbols (e.g., peter, 1)", zh: "常數符號" },
+      { en: "Variable symbols (e.g., X, Y)", zh: "變數符號" },
+      { en: "Function symbols (e.g., fatherof(peter))", zh: "函數符號" },
+      { en: "All Above", zh: "以上皆是（All Above）" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 3,
+    explain: { en: "Ch6 'Syntax of FOL': Terms = Constant symbols, Variables, and Function symbols → d) All Above!", zh: "Ch6「Syntax of FOL」頁：Terms 包括常數、變數同函數符號 → 選 d) All Above！" }
+  },
+  {
+    id: 212, chapter: "predict",
+    q: { en: "[Ch6 5-Opt Prediction] Why does PROLOG only need the Universal quantifier (∀) and not Existential (∃)?", zh: "[Ch6 老師同款預測] 為甚麼 PROLOG 只需要全稱量詞（∀）而不需要存在量詞（∃）？" },
+    options: [
+      { en: "Because ∀ and ∃ are equivalent via De Morgan's rules (e.g., ∃x P ≡ ¬∀x ¬P)", zh: "因為透過德摩根定律 ∀ 同 ∃ 可以互相轉換（等價）" },
+      { en: "Because ∃ cannot be written in computers", zh: "因為電腦寫不到 ∃" },
+      { en: "Because PROLOG uses Propositional Logic only", zh: "因為 PROLOG 只用命題邏輯" },
+      { en: "All Above", zh: "以上皆是" },
+      { en: "None Above", zh: "以上皆非" }
+    ],
+    answer: 0,
+    explain: { en: "Ch6 'Connections between ∀ and ∃': By De Morgan's rules (∀x ¬P ≡ ¬∃x P, ∃x P ≡ ¬∀x ¬P), they are equivalent, so only one quantifier is necessary (PROLOG uses ∀).", zh: "Ch6「Connections between ∀ and ∃」頁：根據德摩根定律，∀ 同 ∃ 可互相轉換，所以只需要其中一個（PROLOG 揀咗用 ∀）。" }
   }
 ];

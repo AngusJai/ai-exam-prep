@@ -126,7 +126,7 @@
         <p class="lang-zh" style="margin-top:6px;">專為「當你咩都唔識」而設嘅中英雙語溫習網頁！100% 根據你嘅 Ch1–Ch6 PPT 整理，內含零基礎比喻、大量手算例題、36 題雙語 MCQ、互動模擬器，以及必考 40% Ch6 邏輯代理滿分大題範文！</p>
         <div style="margin-top:16px; display:flex; flex-wrap:wrap; gap:10px;">
           <button class="btn accent" onclick="window.navTo('essays')">✍️ 直衝 Ch6 40% 大題滿分攻略</button>
-          <button class="btn" style="color:#181c2e;background:#fff;" onclick="window.navTo('mcq')">✅ 做 36 題 MCQ 測驗</button>
+          <button class="btn" style="color:#181c2e;background:#fff;" onclick="window.navTo('mcq')">✅ 做 62 題 MCQ &amp; 上次真題</button>
           <button class="btn" style="color:#181c2e;background:#fff;" onclick="window.navTo('labs')">🧪 玩 A* / CSP / Wumpus 模擬器</button>
         </div>
       </div>
@@ -334,7 +334,7 @@
       <div class="card">
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
           <div>
-            <h1 style="font-size:21px;">✅ MCQ Practice &amp; Mock Exam · 36 題雙語選擇題</h1>
+            <h1 style="font-size:21px;">✅ MCQ Practice &amp; Past Paper · ${window.MCQ_QUESTIONS.length} 題雙語選擇題</h1>
             <p style="font-size:13.5px; color:var(--text-muted); margin-top:2px;">Score in current view 目前得分：<strong>${correct} / ${answered}</strong> (Total ${list.length} questions)</p>
           </div>
           <div style="display:flex; gap:8px;">
@@ -345,7 +345,9 @@
 
         <div class="filter-bar" style="margin-top:14px; margin-bottom:0;">
           ${[
-            ["all", "All (36)"],
+            ["past", "🔥 上次 Midterm 真題 (14)"],
+            ["predict", "🎯 Ch4–6 5選1 預測 (12)"],
+            ["all", `All (${window.MCQ_QUESTIONS.length})`],
             ["ch1", "Ch1"],
             ["ch2", "Ch2"],
             ["ch3", "Ch3"],
@@ -364,7 +366,7 @@
       ${list.map((q, idx) => {
         const chosen = state.mcqAnswers[q.id];
         const isAnswered = chosen !== undefined;
-        const letters = ["A", "B", "C", "D"];
+        const letters = ["A", "B", "C", "D", "E"];
         return `
           <div class="mcq-card">
             <div style="display:flex; justify-content:space-between; margin-bottom:8px;">
